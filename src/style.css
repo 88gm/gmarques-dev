@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=VT323&family=Share+Tech+Mono&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-terminal-bg text-terminal-text font-mono;
+  overflow-x: hidden;
+}
+
+.glow-green {
+  text-shadow: 0 0 8px #00ff41;
+}
+
+.glow-border {
+  box-shadow: 0 0 8px rgba(0, 255, 65, 0.3);
+}
+
+@keyframes fillBar {
+  from { width: 0%; }
+  to   { width: 100%; }
+}
+
+@keyframes blink {
+  0%, 49% { opacity: 1; }
+  50%, 100% { opacity: 0; }
+}

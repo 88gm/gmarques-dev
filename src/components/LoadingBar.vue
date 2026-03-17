@@ -7,7 +7,7 @@
     <div class="w-full max-w-md h-6 border border-terminal-green/50 glow-border bg-terminal-bg p-1">
       <div
         class="h-full bg-terminal-green"
-        style="animation: fillBar 2s linear forwards"
+        style="animation: fillBar 500ms linear forwards"
       />
     </div>
   </div>

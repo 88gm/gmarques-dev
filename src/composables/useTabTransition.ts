@@ -27,7 +27,7 @@ export function useTabTransition(): {
       activeTab.value = id
       isTransitioning.value = false
       timeoutId = null
-    }, 2000)
+    }, 500)
   }
 
   return {

@@ -74,6 +74,6 @@ All personal content (name, bio, work history, skills, contact details) is hardc
 
 ## Tab Effects
 
-- Clicking a new tab shows a retro loading bar (fills left-to-right over 2 seconds) before revealing content
+- Clicking a new tab shows a retro loading bar (fills left-to-right over 0.5 seconds) before revealing content
 - Clicking mid-animation resets the timer for the newly selected tab
 - Active tab label shows a blinking `_` cursor (500ms on/off) at all times, including during loading

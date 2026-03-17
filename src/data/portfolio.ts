@@ -5,7 +5,7 @@ export const portfolioData: PortfolioData = {
     name: 'Gabriel Marques',
     title: 'Senior IT Analyst',
     bio: 'Senior Fullstack Developer specialized in React, Angular and .NET Core, with expertise in AWS, microservices (Lambda), and observability tools (Datadog, Grafana, CloudWatch). Currently expanding into AI-powered development, applying LLMs, prompt engineering, and agentic workflows to boost productivity and build intelligent, automated solutions. Passionate about integrating emerging AI capabilities into real-world applications.',
-    photoUrl: '/photo.jpg',
+    photoUrl: '/public/profilepic.jpg',
   },
   tabs: [
     { id: 'about', label: 'Sobre Mim' },
